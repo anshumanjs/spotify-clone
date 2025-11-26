@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hover Reveal Play Button</title>
+  <style>
+    .parent {
+      position: relative;
+      width: 200px;
+      height: 200px;
+      background-color: #111;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .play-button {
+      width: 100px;
+      height: 100px;
+      background-color: #28a745; /* Green */
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      opacity: 0;
+      transform: scale(0.8);
+      transition: opacity 0.3s ease, transform 0.3s ease;
+      position: absolute;
+    }
+
+    .parent:hover .play-button {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    .play-button svg {
+      width: 40px;
+      height: 40px;
+      fill: white;
+    }
+  </style>
+</head>
+<body>
+
+<div class="parent">
+  <div class="play-button">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg"
+         xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+         viewBox="0 0 330 330" xml:space="preserve">
+      <path id="XMLID_308_" d="M37.728,328.12c2.266,1.256,4.77,1.88,7.272,1.88
+        c2.763,0,5.522-0.763,7.95-2.28l240-149.999
+        c4.386-2.741,7.05-7.548,7.05-12.72
+        c0-5.172-2.664-9.979-7.05-12.72L52.95,2.28
+        c-4.625-2.891-10.453-3.043-15.222-0.4
+        C32.959,4.524,30,9.547,30,15v300
+        C30,320.453,32.959,325.476,37.728,328.12z"/>
+    </svg>
+  </div>
+</div>
+
+</body>
+</html>

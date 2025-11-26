@@ -1,0 +1,371 @@
+.nav {
+    height: 4vw;
+
+}
+
+.logo {
+    width: 28vw;
+    padding: 10px;
+
+}
+
+.logo img {
+    width: 3vw;
+}
+
+.home {
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    top: 4px;
+    left: 400px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100%;
+
+
+}
+
+.home img {
+    width: 25px;
+
+
+}
+
+.searchbar {
+    width: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 100px;
+    position: relative;
+    gap: 2px;
+    background-color: #2a2a2a;
+    top: 4px;
+}
+
+.searchlogo {
+    position: absolute;
+    left: 5px;
+    width: 35px;
+}
+
+.searchlogo img {
+    padding: 2px 0px;
+}
+
+.searchsection {
+    width: 285px;
+    position: absolute;
+    left: 50px;
+    background-color: #2a2a2a;
+
+}
+
+.searchsection input {
+    width: 280px;
+    height: 40px;
+    font-size: 20px;
+    background-color: #2a2a2a;
+    border: none;
+    outline: none;
+}
+
+.browse {
+    position: absolute;
+    right: 2px;
+    display: flex;
+    background-color: #2a2a2a;
+    z-index: 1;
+
+}
+
+.searchlogo img {
+    width: 2vw;
+
+}
+.signup{
+    outline: none;
+    border: none;
+    cursor: pointer;
+    position: absolute;
+    right: 135px;
+    background-color: black;
+    top: 22px;
+    color: white;
+    font-size: 18px;
+}
+.signup:hover{
+    font-weight: bold;
+}
+.login{
+    width:70px;
+    height: 40px;
+    background-color: white;
+    color: #000000;
+    border-radius: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 500px;
+    position: absolute;
+    right: 20px;
+    top: 15px;
+
+}
+
+.login button{
+   width:50px ;
+   height: 30px;
+   outline: none;
+   border: none;
+   cursor: pointer;
+   font-weight: bold;
+}
+
+.container {
+    margin: 8px 5px;
+}
+
+.left {
+    width: 400px;
+    margin: 0 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4vw;
+    position: relative;
+    flex-direction: column;
+    height: 90vh;
+    
+
+}
+
+.plus {
+    background-color: black;
+    width: 2vw;
+    height: 2vw;
+    border-radius: 50%;
+}
+
+.plus img {
+    width: 1.5vw;
+
+}
+
+.heading {
+    width: 370px;
+    height: 50px;
+    margin: 23px 14px;
+    justify-content: space-between;
+    position: absolute;
+    top: 0;
+}
+.songsList{
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    overflow: scroll;
+    flex-direction: column;
+    width: 360px;
+    height: 400px;
+    padding: 5px 0;
+    margin: 5px 0;
+    position: relative;
+
+
+}
+.songsList ul{
+    height: 400px;
+    width: 360px;
+}
+.songCard{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 330px;
+    height: 60px;
+    background-color: #1f1f1f;
+    margin: 20px 0;
+    cursor: pointer;
+    font-size: 12px;
+    padding-right:5px;
+    border-radius: 5px;
+}
+
+
+.songsList ul{
+    text-decoration: none;
+}
+.songCard img{
+    width: 20px;
+}
+
+
+
+.footer {
+    display: flex;
+    position: absolute;
+    bottom: 2%;
+    font-size: 08px;
+    bottom: 4px;
+}
+
+.footer div {
+    margin: 4px;
+}
+
+.footer a {
+    color: #878181;
+    text-decoration: none;
+}
+
+.right {
+    width: 73vw;
+    height: 90vh;
+    margin: 0 8px;
+    position: relative;
+}
+
+.description {
+    justify-content: space-between;
+    padding: 8px 12px;
+    color: white;
+}
+
+.showAllButton {
+    background-color: #2a2a2a;
+    color: white;
+    border: none;
+    outline: none;
+    cursor: pointer;
+
+}
+.showAllButton:hover{
+    font-weight: bold;
+}
+
+.cardContainer {
+    display: flex;
+    gap: 4px;
+    width: 70vw;
+    height: 70vh;
+    overflow-y: scroll;
+    flex-wrap: wrap;
+
+}
+
+.card {
+    width: 150px;
+    height: 250px;
+    margin: 4px 8px;
+    position: relative;
+}
+
+.card img {
+    width: 100%;
+    object-fit: contain;
+}
+
+.card p {
+    font-size: 12px;
+}
+    .play-button {
+      width: 60px;
+      height: 60px;
+      background-color: #28a745; /* Green */
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      opacity: 0;
+      transform: scale(0.8);
+      transition: opacity 0.3s ease, transform 0.3s ease;
+      position: absolute;
+      top: 100px;
+      right: 4px;
+      cursor: pointer;
+    }
+
+    .card:hover .play-button {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    .play-button svg {
+      width: 35px;
+      height: 35px;
+      fill: rgb(11, 11, 11);
+    }
+
+    .player{
+        background-color:rgb(0, 0, 0);
+        width:90%;
+        height: 60px;
+        position: absolute;
+        margin-left: 35px;
+        bottom: 2px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 5px;
+    }
+    .playbar{
+        
+        width:90%;
+        height: 60px;
+        position: absolute;
+        margin-left: 35px;
+        bottom: 2px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+
+        
+        
+    }
+    .songinfo{
+        padding: 5px 10px;
+        margin: 5px 10px;
+        color: rgb(255, 255, 255);
+
+    }
+    .mainbuttons img{
+        width: 30px;
+        cursor: pointer;
+        
+    }
+    .mainbuttons{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+    }
+    .seekbar{
+        width: 80%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 2px;
+        border: 2px solid white;
+        position: absolute;
+        bottom: 4px;
+        left: 136px;
+        z-index: 1;
+        margin:8px 0;
+
+    }
+    .circle{
+        width: 12px;
+        height: 12px;
+        background-color: white;
+        border-radius: 50%;
+        z-index: 1;
+        position: absolute;
+        left: 0px ;
+        transition: left, 0.5s;
+        
+    }

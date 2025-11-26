@@ -1,0 +1,71 @@
+<div class="playlist flex round bg1">
+                    <div class="createplaylist round flex">
+                        <h2>Create your first playlist</h2>
+                        <p>It's easy, we we'll help you </p>
+                        <span class="button">Create playlist</span>
+                    </div>
+                    <div class="podcast round">
+                        <h2>Let's find some podcast to follow</h2>
+                        <p>we we'll keep you updated on new episode</p>
+                        <span class="button">Browse podcast</span>
+                    </div>
+                </div>
+
+
+
+
+                .playlist {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 370px;
+    height: 400px;
+    position: absolute;
+    top: 85px;
+    gap: 20px;
+    overflow-y: scroll;
+
+
+
+
+
+}
+
+.createplaylist {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    height: 400px;
+    background-color: #1f1f1f;
+    margin: 25px 0;
+    padding: 10px 12px;
+    gap: 10px;
+    justify-content: left;
+
+
+
+
+}
+
+.podcast {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    height: 400px;
+    background-color: #1f1f1f;
+    margin: 25px 0;
+    padding: 10px 12px;
+    gap: 10px;
+    justify-content: left;
+}
+.button{
+    width: 140px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100px;
+    background-color: white;
+    color: black;
+}
